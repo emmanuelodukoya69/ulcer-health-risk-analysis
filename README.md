@@ -2,6 +2,8 @@
 
 Power BI dashboard analyzing 500 patient records — connecting ulcer history, H. pylori status, medication use, and lifestyle factors with ulcer severity, bleeding symptoms, and treatment outcomes.
 
+<img width="741" height="418" alt="Ulcer Health Dashboard" src="https://github.com/user-attachments/assets/bc44fef7-62d5-4be2-a63a-b4288d3132d5" />
+
 **Dashboard includes:** summary KPI cards (with year-over-year comparison indicators), an annual patient trend line, average BMI and hemoglobin trend lines, an ulcer history donut chart, an age distribution line chart, an ulcer depth bar chart, a medication distribution column chart, a pain pattern bar chart, and an interactive filter by ulcer stage.
 
 ---
@@ -134,10 +136,5 @@ Healing rate stayed close to 70% across every ulcer stage (Stage 1: 119 of 170; 
 
 1. Use bleeding symptoms (hematemesis/melena) and hemoglobin drop as the primary triage flags for hospitalization decisions — they were the clearest predictors in this data.
 2. Reinforce NSAID-use screening for patients with a prior ulcer history, given the higher overlap observed between NSAID use and previous/recurrent ulcers.
-3. Maintain routine H. pylori testing across all patients, since positivity did not cluster in any particular stage — it's a broad, not a late-stage, risk factor here.
-4. Since healing rates were similar across stages and treatment types, investigate what other factors (adherence, follow-up timing, comorbidities) might better explain the 150 persistent cases.
-5. Track hemoglobin and bleeding status longitudinally for at-risk patients to catch deterioration early, before hospitalization becomes necessary.
-
----
-
-*Source: Ulcer Health Risk Analysis dashboard (Power BI), 500-record patient dataset. Visuals originally designed by AnalysisWithOdukoya; this project is a replication built for portfolio and learning purposes.*
+3. Since healing rates were similar across stages and treatment types, investigate what other factors (adherence, follow-up timing, comorbidities) might better explain the 150 persistent cases.
+4. Track hemoglobin and bleeding status longitudinally for at-risk patients to catch deterioration early, before hospitalization becomes necessary.
