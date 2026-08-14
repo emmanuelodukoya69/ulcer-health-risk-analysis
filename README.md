@@ -134,7 +134,7 @@ Healing rate stayed close to 70% across every ulcer stage (Stage 1: 119 of 170; 
 
 ## Recommendations
 
-1. Use bleeding symptoms (hematemesis/melena) and hemoglobin drop as the primary triage flags for hospitalization decisions — they were the clearest predictors in this data.
+1. Use bleeding symptoms (hematemesis/melena) and hemoglobin drop as the primary triage flags for hospitalization decisions, they were the clearest predictors in this data.
 2. Reinforce NSAID-use screening for patients with a prior ulcer history, given the higher overlap observed between NSAID use and previous/recurrent ulcers.
 3. Since healing rates were similar across stages and treatment types, investigate what other factors (adherence, follow-up timing, comorbidities) might better explain the 150 persistent cases.
 4. Track hemoglobin and bleeding status longitudinally for at-risk patients to catch deterioration early, before hospitalization becomes necessary.
